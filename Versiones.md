@@ -4,6 +4,7 @@ v11.2.0 - Beta
 - Se agrego campo para mostrar el número de días vencida la factura.
   Si el número es negativo, muestra el número de días que lleva vencida.
   Si el número es positivo, muestra el número de días que falta para vencerse.
+- Los documentos que aparecen vencidos, se muestran en rojo.
 
 v11.1.0 - Alpha
 - Liberación: 29/ABR/2018
